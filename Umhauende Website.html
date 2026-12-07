@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Umhauende Website</title>
+  <link rel="stylesheet" href="styleum.css">
+  <script src="scriptum.js" defer></script>
+</head>
+  <body>
+    <h1>Umhauende Website</h1>
+    <h6><em><strong>Noch nie</strong> hat Sie eine Website mehr umgehauen</em></h6>
+    <button><em>Knopf</em></button>
+    <br><p class="klein">Dieser Knopf ist in Wartung</p>
+    <input type="button" value="Umhauender Knopf" onclick="umhauen()">
+    <h5>Hier sind die Studienergebnisse zum Umhauen:</h5>
+    <div class="tabelle">
+    <table id="tabelle">
+      <tr>
+        <td><strong>Anzahl</strong></td>
+        <td><strong>Gefühlslage</strong></td>
+      </tr>
+      <tr>
+        <td>0</td>
+        <td>Neutral</td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Überrascht</td>
+      </tr>
+      <tr>
+        <td>2-5</td>
+        <td>umgehauen</td>
+      </tr>
+      <tr>
+        <td>5-100</td>
+        <td>Zusammengebrochen</td>
+      </tr>
+      <tr>
+        <td>100+</td>
+        <td>Exitus Mortus</td>
+      </tr>
+    </table>
+    </div>
+    <div class="eigen">
+      <p>Sie wurden schon so oft umgehauen: </p>
+      <p id="output"></p><p id="output2"></p>
+    </div>
+      <h5>Synony-Checker 24</h5>
+    <div class="syn">
+      <p> Sie wollen überprüfen ob ein Wort ein Synonym für <em>Umhauen</em> ist? Dann geben Sie einfach ein Wort im unterem Feld ein, und Sie erhalten die Antwort!</p>
+      <input type="text" id="bueno">
+      <input type="button" id="absendung" value="Prüfen" onclick="suche()">
+      <p class="klein"><em> Die Rechtschreibung muss für akurate Resultate korrekt sein.</em></p>
+      <p id="output3"></p>
+    </div>
+  </body>
+</html>

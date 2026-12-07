@@ -1,0 +1,57 @@
+body {
+  font-size: 200% ;
+  text-align: center;
+  font-family: Arial;
+  background-color: aliceblue;
+}
+h6 {
+  margin-top: -40px;
+}
+.klein {
+  font-size: 40%;
+  margin-top: 0px;
+}
+.tabelle {
+  font-size: 75%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+table{
+border-width: 2px;
+  border-color: black;
+  border-style: solid;
+  background-color: white;
+}
+
+td {
+  border-width: 1px;
+  border-color: black;
+  border-style: solid;
+}
+
+.eigen {
+  font-size: 75%;
+  background-color: darkgrey;
+  border-color: black;
+  border-style: groove;
+  border-width: 5px;
+  margin-left: 40%;
+  margin-right: 40%;
+  margin-top: 40px;
+
+}
+
+#output {
+  margin-top: -20px;
+  display: inline;
+}
+
+#output2 {
+  margin-top: -20px;
+  display: inline;
+}
+.syn {
+  font-size: 60%;
+}
